@@ -25,8 +25,8 @@ This exercise has been done with the following assumptions:
         git clone https://github.com/gokuldemo/demo001.git
 
 2. Execute the wrapper by parsing the options to "deploy", "destroy" and "test" options to perform the corresponding actions:   
-         ./wrapper.sh deploy - Will deploy the infrastructure required and configure the environment to compile the source code and deploy the binary to the application server.   
-       ./wrapper.sh destroy - Will destroy the infrastructre and configuration that were created to execute this project.  
-       ./wrapper.sh test - Will deploy and run the test cases defined in the test framework.   
+         **./wrapper.sh deploy** - Will deploy the infrastructure required and configure the environment to compile the source code and deploy the binary to the application server.   
+       **./wrapper.sh destroy** - Will destroy the infrastructure and configuration that were created to execute this project.  
+       **./wrapper.sh test** - Will deploy and run the test cases defined in the test framework.   
 
 Notes:
