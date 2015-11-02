@@ -1,6 +1,6 @@
-# demo001
-#To showcase devops fluency
-#To record the start time of the project - The TIME is 18:34 GMT!!
+ demo001
+To showcase devops fluency
+To record the start time of the project - The TIME is 18:34 GMT!!
 
 **Scope**:  
 
@@ -20,7 +20,8 @@ This exercise has been done with the following assumptions:
 5. [Vagrant-Berkshelf](https://github.com/berkshelf/vagrant-berkshelf)  
 6. [Test Kitchen - Vagrant](https://github.com/test-kitchen/kitchen-vagrant)
 
-**Installation Instructions:**
+**Installation Instructions:**   
+
 1. Clone the repository using the command:
         git clone https://github.com/gokuldemo/demo001.git
 
